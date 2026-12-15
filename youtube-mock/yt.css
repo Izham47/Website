@@ -1,0 +1,18 @@
+.Img{
+  width: 300px;
+  height: 170px;
+  display:block;
+}
+
+.preview{
+  width: 300px;
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 15px;
+}
+
+
+
+.searchbox{
+  display: block;
+}
